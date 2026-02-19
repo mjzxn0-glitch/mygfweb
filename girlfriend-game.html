@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Game</title>
+    <style>
+        body {
+            background-color: #ffb3d9; /* Hello Kitty pink */
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            color: #333;
+            text-align: center;
+        }
+        .photo {
+            width: 200px;
+            height: auto;
+            border-radius: 15px;
+            margin: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Our Fun Memory Game!</h1>
+    <h2>Can you guess these memories?</h2>
+
+    <div id="memoryGame">
+        <img src="path_to_photo1.jpg" class="photo" alt="Memory 1">
+        <p>What was our favorite activity at this place?</p>
+        <button onclick="showAnswer('answer1')">Show Answer</button>
+        <div id="answer1" style="display:none;">Answer: ... (insert answer here)</div>
+
+        <img src="path_to_photo2.jpg" class="photo" alt="Memory 2">
+        <p>What funny thing happened during this trip?</p>
+        <button onclick="showAnswer('answer2')">Show Answer</button>
+        <div id="answer2" style="display:none;">Answer: ... (insert answer here)</div>
+        
+        <!-- More memory photos and questions can be added similarly -->
+    </div>
+
+    <script>
+        function showAnswer(answerId) {
+            var answerDiv = document.getElementById(answerId);
+            answerDiv.style.display = (answerDiv.style.display === 'none') ? 'block' : 'none';
+        }
+    </script>
+</body>
+</html>
